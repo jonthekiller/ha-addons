@@ -11,5 +11,5 @@
 # The base index is multi-arch (amd64/arm64): buildx resolves the matching
 # platform layer for each build.
 
-ARG VERT_DIGEST=sha256:df3a22efeccf0e37adc3b4d01ecc1bd4ad2bc00ec44dc4672f74b23ba8f3ede9
+ARG VERT_DIGEST=sha256:67cc0ecfcc81ea6c0c7dd730582acc1093cd2e97a96f365fa5b69d7bc0edbd8b
 FROM ghcr.io/vert-sh/vert@${VERT_DIGEST}
